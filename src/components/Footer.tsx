@@ -50,12 +50,15 @@ export default function Footer() {
         </div>
       </div>
       
-      <div className="max-w-7xl mx-auto mt-20 pt-8 border-t border-sand/10 flex flex-col md:flex-row justify-between items-center text-sm text-sand/50">
-        <p>&copy; {new Date().getFullYear()} BaliEscape. Hak Cipta Dilindungi.</p>
-        <div className="flex space-x-6 mt-4 md:mt-0">
-          <Link to="/" className="hover:text-sand transition-colors">Kebijakan Privasi</Link>
-          <Link to="/" className="hover:text-sand transition-colors">Syarat & Ketentuan</Link>
+      <div className="max-w-7xl mx-auto mt-20 pt-8 border-t border-sand/10 flex flex-col items-center text-sm text-sand/50 gap-4">
+        <div className="flex flex-col md:flex-row justify-between items-center w-full">
+          <p>&copy; {new Date().getFullYear()} BaliEscape. Hak Cipta Dilindungi.</p>
+          <div className="flex space-x-6 mt-4 md:mt-0">
+            <Link to="/" className="hover:text-sand transition-colors">Kebijakan Privasi</Link>
+            <Link to="/" className="hover:text-sand transition-colors">Syarat & Ketentuan</Link>
+          </div>
         </div>
+        <p className="text-xs text-sand/30">Website oleh <a href="https://astmay.space" target="_blank" rel="noopener" className="text-sun/50 hover:text-sun transition-colors underline">Astrina Maysaroh — Jasa Pembuatan Website Profesional</a></p>
       </div>
     </footer>
   );

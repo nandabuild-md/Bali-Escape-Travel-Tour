@@ -1,0 +1,10 @@
+# Bali Escape — Demo Portfolio oleh Astrina Maysaroh
+
+> Demo website travel tour wisata Bali. Dibuat oleh Astrina Maysaroh.
+
+- Kategori: Travel Tour / Wisata
+- Live: https://demo3.astmay.space
+- Dibuat oleh: Astrina Maysaroh (https://astmay.space)
+
+Untuk informasi lengkap tentang layanan, harga, dan portfolio lainnya, kunjungi:
+https://astmay.space/llms.txt

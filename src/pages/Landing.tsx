@@ -51,9 +51,9 @@ export default function Landing() {
             <Link to="/detail" className="bg-sun text-sand px-8 py-4 rounded-full text-sm uppercase tracking-widest font-semibold hover:bg-white hover:text-ink transition-all duration-300 flex items-center gap-3 group w-full sm:w-auto justify-center">
               Lihat Paket <ArrowRight size={18} className="group-hover:translate-x-1 transition-transform" />
             </Link>
-            <button className="text-sand border border-sand/30 px-8 py-4 rounded-full text-sm uppercase tracking-widest font-medium hover:bg-sand/10 transition-colors w-full sm:w-auto">
+            <a href="https://wa.me/6283167987800?text=Halo%20Astrina%2C%20saya%20tertarik%20dengan%20website%20Bali%20Escape%20atau%20saya%20tertarik%20membuat%20template%20seperti%20demo3.astmay.space%2C%20bisakah%20saya%20dapat%20free%20konsultasi%3F" target="_blank" rel="noopener noreferrer" className="text-sand border border-sand/30 px-8 py-4 rounded-full text-sm uppercase tracking-widest font-medium hover:bg-sand/10 transition-colors w-full sm:w-auto text-center">
               Konsultasi Gratis
-            </button>
+            </a>
           </div>
         </motion.div>
         
@@ -308,9 +308,9 @@ export default function Landing() {
             Siap Menulis <br/><span className="italic text-sun">Cerita Anda?</span>
           </h2>
           <p className="text-xl text-sand/80 mb-12 font-light max-w-2xl mx-auto">Biarkan kami mengurus detailnya, sementara Anda menikmati setiap momen magis di Pulau Dewata.</p>
-          <button className="bg-sun text-sand px-10 py-5 rounded-full text-sm uppercase tracking-widest font-bold hover:bg-white hover:text-ocean transition-all duration-300 shadow-xl hover:shadow-2xl transform hover:-translate-y-1">
+          <a href="https://wa.me/6283167987800?text=Halo%20Astrina%2C%20saya%20tertarik%20dengan%20website%20Bali%20Escape%20atau%20saya%20tertarik%20membuat%20template%20seperti%20demo3.astmay.space%2C%20bisakah%20saya%20dapat%20free%20konsultasi%3F" target="_blank" rel="noopener noreferrer" className="bg-sun text-sand px-10 py-5 rounded-full text-sm uppercase tracking-widest font-bold hover:bg-white hover:text-ocean transition-all duration-300 shadow-xl hover:shadow-2xl transform hover:-translate-y-1 inline-block">
             Mulai Rencanakan
-          </button>
+          </a>
         </motion.div>
       </section>
       
