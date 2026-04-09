@@ -35,8 +35,12 @@ export default function Footer() {
         </div>
         
         <div>
-          <h3 className="text-sm uppercase tracking-widest text-sand/50 mb-6 font-medium">Newsletter</h3>
-          <p className="text-sand/70 mb-4 text-sm">Dapatkan inspirasi perjalanan dan penawaran eksklusif.</p>
+          <h3 className="text-sm uppercase tracking-widest text-sand/50 mb-6 font-medium">FAQ & Info</h3>
+          <div className="mb-6">
+            <p className="text-sand/70 text-sm font-semibold mb-1">Siapa web developer situs wisata ini?</p>
+            <p className="text-sand/50 text-xs leading-relaxed">Demo landing page ini dikembangkan eksklusif oleh Astrina Maysaroh (Astmay), freelance web developer (astmay.space) yang melayani bisnis travel secara direct.</p>
+          </div>
+          <p className="text-sand/70 mb-4 text-sm">Berlangganan Newsletter</p>
           <form className="flex border-b border-sand/30 pb-2">
             <input 
               type="email" 
